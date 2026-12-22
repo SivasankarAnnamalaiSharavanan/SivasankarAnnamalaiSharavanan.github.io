@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Research projects by Sivasankar Annamalai Sharavanan — single-cell tumor microenvironment, composite lymphoma, UMI error correction, phylogenetic software and computational drug discovery.">
+<title>Projects · Sivasankar Annamalai Sharavanan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="canonical" href="https://sivasankarannamalaisharavanan.github.io/projects.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Sivasankar Annamalai Sharavanan">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects · Sivasankar Annamalai Sharavanan">
+<meta property="og:description" content="Research projects by Sivasankar Annamalai Sharavanan — single-cell tumor microenvironment, composite lymphoma, UMI error correction, phylogenetic software and computational drug discovery.">
+<meta property="og:url" content="https://sivasankarannamalaisharavanan.github.io/projects.html">
+<meta name="twitter:card" content="summary">
+<script>try{var t=localStorage.getItem('sas-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span data-doodle="logo" style="width:38px;height:38px;color:var(--doodle)"></span><span>Sivasankar A. S.</span></a>
+    <button class="icon-btn menu" id="menu" aria-expanded="false" aria-controls="links" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="bookshelf.html">Books</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="icon-btn theme" aria-label="Switch colour mode">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <div>
+        <p class="note">things I've built &amp; studied</p>
+        <h1>Research projects</h1>
+        <p class="lead">A selection of work across cancer genomics, single-cell biology, computational tooling and structure-based drug discovery. Use the filters to narrow by theme.</p>
+      </div>
+      <div class="doodle-lg" data-doodle="flask"></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="filters" data-items=".proj" aria-label="Filter projects by theme">
+        <button class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="genomics" aria-pressed="false">Cancer genomics</button>
+        <button class="chip" data-filter="singlecell" aria-pressed="false">Single-cell</button>
+        <button class="chip" data-filter="tooling" aria-pressed="false">Software &amp; methods</button>
+        <button class="chip" data-filter="discovery" aria-pressed="false">Drug discovery</button>
+      </div>
+
+      <div class="grid g2">
+        <article class="proj card c-mint" data-type="singlecell genomics">
+          <span class="badge">published</span>
+          <div class="top"><span class="ic" data-doodle="umap"></span><div><p class="meta">WashU · Gomez Lab</p><h3>Single-cell tumor microenvironment in plasma-cell disorders</h3></div></div>
+          <p>Analyzed scRNA-seq from multiple myeloma across a diverse cohort with Scanpy, Seurat and scVI-tools — QC, normalization, batch integration, cell-type annotation and immune/inflammatory comparison, plus germline-variant ancestry work with Monopogen. Contributed to the 2026 <em>Blood</em> study.</p>
+          <ul class="tags"><li class="tag">Scanpy</li><li class="tag">Seurat</li><li class="tag">scVI-tools</li><li class="tag">Monopogen</li></ul>
+        </article>
+
+        <article class="proj card c-lav" data-type="genomics">
+          <span class="badge">published</span>
+          <div class="top"><span class="ic" data-doodle="tree"></span><div><p class="meta">WashU · Gomez Lab</p><h3>Composite Hodgkin / non-Hodgkin lymphoma &amp; shared founding precursors</h3></div></div>
+          <p>Studied whether two histologies share a common precursor through somatic variants, VAF comparison, copy-number analysis (CNVkit), mutational signatures (sigfit, AID signatures) and FFPE-artifact filtering with GATK orientation-bias — validated against AmpliSeq. Published in <em>Cancer Genetics</em>.</p>
+          <ul class="tags"><li class="tag">GATK</li><li class="tag">CNVkit</li><li class="tag">sigfit</li><li class="tag">AmpliSeq</li></ul>
+        </article>
+
+        <article class="proj card c-peach" data-type="genomics tooling">
+          <div class="top"><span class="ic" data-doodle="microscope"></span><div><p class="meta">WashU · in progress</p><h3>UMI-corrected fgbio vs. standard somatic exome workflows</h3></div></div>
+          <p>Built a custom Docker image (fgbio + BWA + SAMtools) to collapse UMI families into consensus reads and recover rare somatic variants in deeply sequenced Hodgkin lymphoma exomes, comparing UMI-corrected consensus calls with conventional read-level workflows to study how error correction affects the sensitivity and specificity of low-frequency variant detection.</p>
+          <ul class="tags"><li class="tag">fgbio</li><li class="tag">Docker</li><li class="tag">BWA-MEM</li><li class="tag">IGV</li></ul>
+        </article>
+
+        <article class="proj card c-sky" data-type="genomics">
+          <div class="top"><span class="ic" data-doodle="chart"></span><div><p class="meta">WashU · in progress</p><h3>Hodgkin lymphoma relapse &amp; clonal change</h3></div></div>
+          <p>Developed exome workflows comparing diagnosis and relapse tumors to classify mutations as shared, newly emergent, lost or expanding — using Mutect2, Strelka and VarScan, VAF-based filtering, manual IGV review, and Fishplot / clevRvis to visualize clonal dynamics.</p>
+          <ul class="tags"><li class="tag">Mutect2</li><li class="tag">Strelka</li><li class="tag">Fishplot</li></ul>
+        </article>
+
+        <article class="proj card c-rose" data-type="singlecell genomics">
+          <div class="top"><span class="ic" data-doodle="cell"></span><div><p class="meta">WashU · in progress</p><h3>Somatic variant calling from single-cell RNA-seq</h3></div></div>
+          <p>Evaluated SComatic and Monopogen for cell-type-aware somatic variant detection, accounting for sparse coverage, allele-specific expression, RNA-editing and technical artifacts — cross-checking candidate calls against matched tumor/normal exome evidence.</p>
+          <ul class="tags"><li class="tag">SComatic</li><li class="tag">Monopogen</li><li class="tag">scRNA-seq</li></ul>
+        </article>
+
+        <article class="proj card c-butter" data-type="genomics">
+          <div class="top"><span class="ic" data-doodle="virus"></span><div><p class="meta">WashU · in progress</p><h3>Radiation-associated signatures in breast cancer</h3></div></div>
+          <p>Curating Guardant360 targeted-panel variants for a RECA-framework cohort: reconciling HGVS descriptions with GRCh38 coordinates, validating alleles (VEP), and testing whether SigProfiler and sigfit reproduce exposure-associated signals from limited mutation counts.</p>
+          <ul class="tags"><li class="tag">VEP</li><li class="tag">SigProfiler</li><li class="tag">sigfit</li></ul>
+        </article>
+
+        <article class="proj card c-mint" data-type="tooling">
+          <div class="top"><span class="ic" data-doodle="terminal"></span><div><p class="meta">Saint Louis University · Dr. Dapeng Zhang</p><h3>ProDisc — configurable phylogenetic analysis tool</h3></div></div>
+          <p>Co-developed a Python application giving users control over scoring assumptions: 7 BLOSUM and 6 PAM matrices, tunable gap penalties, neighbor joining, and a bootstrap procedure producing majority-rule consensus trees with branch support. Exports Newick trees and run summaries.</p>
+          <ul class="tags"><li class="tag">Python</li><li class="tag">Neighbor joining</li><li class="tag">Bootstrapping</li></ul>
+        </article>
+
+        <article class="proj card c-lav" data-type="discovery">
+          <div class="top"><span class="ic" data-doodle="antibody"></span><div><p class="meta">SASTRA · Dr. Ramya L.</p><h3>AQP4–IgG1 interaction inhibitors for NMOSD</h3></div></div>
+          <p>Modeled the AQP4 tetramer (SWISS-MODEL) and its interface with IgG1, ran blind protein–protein docking with Rosetta, then screened Lipinski-filtered compounds with AutoDock Vina to identify molecules predicted to disrupt the AQP4–IgG1 interaction as potential NMOSD therapeutics.</p>
+          <ul class="tags"><li class="tag">Rosetta</li><li class="tag">AutoDock Vina</li><li class="tag">PyMOL</li></ul>
+        </article>
+
+        <article class="proj card c-peach" data-type="discovery">
+          <div class="top"><span class="ic" data-doodle="virus"></span><div><p class="meta">SASTRA · Dr. R. M. Yennamalli</p><h3>Drug repurposing against the dengue envelope protein</h3></div></div>
+          <p>Screened FDA-listed compounds against the Site-2 dimer interface of envelope protein E — looking for molecules that might stabilize its metastable prefusion conformation — then clustered candidates in Schrödinger Canvas and assessed the leads with molecular-dynamics simulations in GROMACS. Presented at ISMB 2022.</p>
+          <ul class="tags"><li class="tag">AutoDock</li><li class="tag">Schrödinger Canvas</li><li class="tag">GROMACS</li></ul>
+        </article>
+
+        <article class="proj card c-sky" data-type="discovery">
+          <div class="top"><span class="ic" data-doodle="people"></span><div><p class="meta">Mentored · Dr. Sangeetha Sathyanarayan</p><h3>Phytochemical candidates for type I hypersensitivity</h3></div></div>
+          <p>As senior mentor, guided a comparative virtual screen of phytochemicals against reference antihistamines at the H1 receptor (PDB 3RZE), using PLIP interaction profiling and ADMET analysis (pkCSM, SwissADME) to shortlist candidate ligands with favorable predicted pharmacokinetic and toxicity profiles.</p>
+          <ul class="tags"><li class="tag">PLIP</li><li class="tag">pkCSM</li><li class="tag">SwissADME</li></ul>
+        </article>
+
+        <article class="proj card c-rose" data-type="discovery">
+          <div class="top"><span class="ic" data-doodle="flask"></span><div><p class="meta">DG Vaishnav · Dr. D. Jayakumar</p><h3>Natural-product-guided coumarin synthesis</h3></div></div>
+          <p>Compared a synthesized coumarin with its natural analogue — characterizing both by NMR, FTIR and HR-EI mass spectrometry, and assaying them for antioxidant activity (DPPH) and cytotoxicity against HepG2 liver-cancer cells (MTT).</p>
+          <ul class="tags"><li class="tag">NMR / FTIR</li><li class="tag">DPPH assay</li><li class="tag">MTT / HepG2</li></ul>
+        </article>
+
+        <article class="proj card c-butter" data-type="discovery">
+          <div class="top"><span class="ic" data-doodle="sprout"></span><div><p class="meta">DG Vaishnav · Dr. Sangeetha Sathyanarayan</p><h3>Cadmium phytoremediation with <em>Brassica nigra</em></h3></div></div>
+          <p>Evaluated Indian mustard as a cadmium bioaccumulator — quantifying cadmium in soil and plant tissue over three weeks and profiling antioxidant enzymes, pigments and proteins as a measure of the plant's biochemical stress response. Best Poster, Synergic Sciences 2020.</p>
+          <ul class="tags"><li class="tag">AAS / UV–Vis</li><li class="tag">Enzyme assays</li><li class="tag">SDS-PAGE</li></ul>
+        </article>
+      </div>
+
+      <p class="note" style="margin-top:28px">More detail on the published studies lives on the <a href="publications.html">Publications</a> page.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><p class="note" style="margin:0 0 4px">Let's talk science.</p><p style="margin:0">© <span id="year">2026</span> Sivasankar Annamalai Sharavanan</p></div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="publications.html">Publications</a><a href="bookshelf.html">Books</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></nav>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
